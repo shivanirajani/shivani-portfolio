@@ -264,10 +264,6 @@ const Aside = () => {
               <div className="icon-box">
                 <FaGithub />
               </div>
-              <div className="contact-info">
-                <p className="contact-title">GitHub</p>
-                <a href="https://github.com/shivanirajani/" className="contact-link" target="_blank" rel="noopener noreferrer">Shivani GitHub</a>
-              </div>
             </li>
           </ul>
         </div>
